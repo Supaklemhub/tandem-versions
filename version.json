@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "0.21.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-53.apk",
+  "versionCode": 54,
+  "versionName": "0.21.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-54.apk",
   "taille": 5713502,
-  "sha256": "436992f5e669bbd86941387b0f830b9378dc1f94298152ea48c513f78264c7be",
-  "nouveautes": "Mises à jour en un toucher : quand une nouvelle version est prête, Tandem la propose et s'installe tout seul."
+  "sha256": "416f95334f616306f98cd59893fd277b9e31e26b60b94bf712d307c2fcc00854",
+  "nouveautes": "Petite version d'essai : si tu lis ceci, la mise à jour automatique fonctionne."
 }
