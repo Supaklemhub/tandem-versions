@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.22.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-55.apk",
-  "taille": 5731602,
-  "sha256": "4ab7f5deacb8e1dae9ac83568825491002e6906b3f65b92575455c6f110bb8eb",
-  "nouveautes": "Les menus de la semaine indiquent leur coût, d'après les prix de vos articles de courses."
+  "versionCode": 56,
+  "versionName": "0.23.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-56.apk",
+  "taille": 5734862,
+  "sha256": "bc1667ed96d41d953d3f0e39261b42e2abf72724fd1be9ac1e90cd75b46337fd",
+  "nouveautes": "« Nous deux » plus simple : vos mots restent 7 jours dans un fil, on voit si l'autre a lu, et la notification ouvre directement le mot."
 }
