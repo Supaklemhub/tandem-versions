@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.26.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-61.apk",
-  "taille": 5790746,
-  "sha256": "6aeb4f98e30dd91a93cf887f1efb93f88d2cb64f868e60bd03dad65d904b72a5",
-  "nouveautes": "« Nous deux » s'installe tout en haut d'Aujourd'hui."
+  "versionCode": 62,
+  "versionName": "0.27.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-62.apk",
+  "taille": 5799974,
+  "sha256": "3c387b466226cabcf0d7595df0497171d00c88ee255ba9feeda783e2d5e3e1f9",
+  "nouveautes": "Voir ce que l'autre a prévu, et lui proposer « Je peux la prendre ? » quand on a un moment de plus."
 }
