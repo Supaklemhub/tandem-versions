@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "0.24.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-57.apk",
-  "taille": 5738038,
-  "sha256": "41a685c35dcf5234a5e803101f207edea77c24376e19445185178891b78048cf",
-  "nouveautes": "Courses : « il en faut » et « j'en prends » sont séparés (un filet d'échalotes suffit pour deux), et les menus montrent la liste et son prix avant de l'envoyer."
+  "versionCode": 58,
+  "versionName": "0.24.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-58.apk",
+  "taille": 5739730,
+  "sha256": "f949ca429e50373a7d5f15d794e98a88b0217d79da2f3c910cae14acccc4f5e5",
+  "nouveautes": "Le week-end, on choisit aussi qui cuisine le midi, pas seulement le soir."
 }
