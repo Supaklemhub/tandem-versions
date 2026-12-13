@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.26.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-60.apk",
+  "versionCode": 61,
+  "versionName": "0.26.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-61.apk",
   "taille": 5790746,
-  "sha256": "5dcafae9f1a5f4bd111c7b0a48101b27f56d7c301468896214a110bd14f81f58",
-  "nouveautes": "« Nos envies », dans Nous deux : notez ce qui vous ferait plaisir à deux, piochez-en une quand vous avez un moment, et gardez vos souvenirs."
+  "sha256": "6aeb4f98e30dd91a93cf887f1efb93f88d2cb64f868e60bd03dad65d904b72a5",
+  "nouveautes": "« Nous deux » s'installe tout en haut d'Aujourd'hui."
 }
