@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.23.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-56.apk",
-  "taille": 5734862,
-  "sha256": "bc1667ed96d41d953d3f0e39261b42e2abf72724fd1be9ac1e90cd75b46337fd",
-  "nouveautes": "« Nous deux » plus simple : vos mots restent 7 jours dans un fil, on voit si l'autre a lu, et la notification ouvre directement le mot."
+  "versionCode": 57,
+  "versionName": "0.24.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-57.apk",
+  "taille": 5738038,
+  "sha256": "41a685c35dcf5234a5e803101f207edea77c24376e19445185178891b78048cf",
+  "nouveautes": "Courses : « il en faut » et « j'en prends » sont séparés (un filet d'échalotes suffit pour deux), et les menus montrent la liste et son prix avant de l'envoyer."
 }
