@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "0.25.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-59.apk",
-  "taille": 5764810,
-  "sha256": "6b9385acd5bc15199d59ea8d086f582a1ef39a72ed65b8a2042bfc87315f35b4",
-  "nouveautes": "« En magasin » : la liste rien que pour le rayon, le panier et son prix, et l'autre suit en direct. Plus « ajouté par » et les articles à prendre à chaque fois."
+  "versionCode": 60,
+  "versionName": "0.26.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-60.apk",
+  "taille": 5790746,
+  "sha256": "5dcafae9f1a5f4bd111c7b0a48101b27f56d7c301468896214a110bd14f81f58",
+  "nouveautes": "« Nos envies », dans Nous deux : notez ce qui vous ferait plaisir à deux, piochez-en une quand vous avez un moment, et gardez vos souvenirs."
 }
