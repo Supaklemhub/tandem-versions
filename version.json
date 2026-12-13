@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "0.27.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-62.apk",
-  "taille": 5799974,
-  "sha256": "3c387b466226cabcf0d7595df0497171d00c88ee255ba9feeda783e2d5e3e1f9",
-  "nouveautes": "Voir ce que l'autre a prévu, et lui proposer « Je peux la prendre ? » quand on a un moment de plus."
+  "versionCode": 63,
+  "versionName": "0.27.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-63.apk",
+  "taille": 5821326,
+  "sha256": "5bb53a42d123aa5cbda01006c32b920f97cbb0350d6bccaab55837814425e6ea",
+  "nouveautes": "Dans Alimentation, touchez « Les courses : … » pour proposer de les prendre, les passer à l'autre ou répondre."
 }
