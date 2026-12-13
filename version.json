@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.24.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-58.apk",
-  "taille": 5739730,
-  "sha256": "f949ca429e50373a7d5f15d794e98a88b0217d79da2f3c910cae14acccc4f5e5",
-  "nouveautes": "Le week-end, on choisit aussi qui cuisine le midi, pas seulement le soir."
+  "versionCode": 59,
+  "versionName": "0.25.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-59.apk",
+  "taille": 5764810,
+  "sha256": "6b9385acd5bc15199d59ea8d086f582a1ef39a72ed65b8a2042bfc87315f35b4",
+  "nouveautes": "« En magasin » : la liste rien que pour le rayon, le panier et son prix, et l'autre suit en direct. Plus « ajouté par » et les articles à prendre à chaque fois."
 }
