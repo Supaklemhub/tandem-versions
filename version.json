@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.27.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-63.apk",
-  "taille": 5821326,
-  "sha256": "5bb53a42d123aa5cbda01006c32b920f97cbb0350d6bccaab55837814425e6ea",
-  "nouveautes": "Dans Alimentation, touchez « Les courses : … » pour proposer de les prendre, les passer à l'autre ou répondre."
+  "versionCode": 64,
+  "versionName": "0.28.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-64.apk",
+  "taille": 5823026,
+  "sha256": "9be668d2708cd828d968d6fe9351dd01818572db9f87fb13264927c782dc2b04",
+  "nouveautes": "Les Papiers deviennent le Coffre-fort, et l'autre est prévenu quand vous y déposez un papier."
 }
