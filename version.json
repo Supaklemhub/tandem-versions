@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "0.28.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-66.apk",
-  "taille": 5823626,
-  "sha256": "1bcc014636f4630c0686da736763976c2e6c0b005e486257be39b80def454d66",
-  "nouveautes": "Un repas oublié ne revient plus vous attendre le lendemain : il s'efface doucement."
+  "versionCode": 67,
+  "versionName": "0.29.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-67.apk",
+  "taille": 5824474,
+  "sha256": "22402b66f32ee9a0e3c3e134e42b2f40857b8cb291f0edc15cf3d3a66e6ae6ee",
+  "nouveautes": "Aujourd'hui s'allège : moins de cartes, plus d'air, et l'essentiel tout de suite sous les yeux."
 }
