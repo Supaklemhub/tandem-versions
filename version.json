@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.31.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-70.apk",
-  "taille": 5873178,
-  "sha256": "ab19b921f48cfd2c0baf3b9844fecdac778efe91824e684aa254e3d3820f8082",
-  "nouveautes": "Les mots de « Nous deux » arrivent comme une vraie conversation : on répond directement depuis la notification, ou dans une petite bulle."
+  "versionCode": 71,
+  "versionName": "0.31.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-71.apk",
+  "taille": 5873450,
+  "sha256": "3a944e1127d3fb7f8a304c1e91fabe8487fbe3c7114185a781df2cd47b35a246",
+  "nouveautes": "Aujourd'hui reste sur aujourd'hui : en bas, seulement ce que l'autre a de prévu dans la journée, pour lui donner un coup de main."
 }
