@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "0.28.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-64.apk",
-  "taille": 5823026,
-  "sha256": "9be668d2708cd828d968d6fe9351dd01818572db9f87fb13264927c782dc2b04",
-  "nouveautes": "Les Papiers deviennent le Coffre-fort, et l'autre est prévenu quand vous y déposez un papier."
+  "versionCode": 65,
+  "versionName": "0.28.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-65.apk",
+  "taille": 5823622,
+  "sha256": "dfcdcad135773bd3e0e922a159b572dffc1da857c1d650383f990a1bf5ffd027",
+  "nouveautes": "Les menus comptent maintenant les couverts d'après les profils, et proposent moins de viande dans la semaine."
 }
