@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "0.30.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-68.apk",
+  "versionCode": 69,
+  "versionName": "0.30.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-69.apk",
   "taille": 5827242,
-  "sha256": "3229a58f6490b22cdcabb0b3ee815fd96ff4c05ce2896314f2a23e34b38f39f6",
-  "nouveautes": "Chaque tâche cochée a droit à sa petite fête, et ce qui attend n'est jamais grave : profitez de vos moments libres."
+  "sha256": "016eb527e01089cdc4534344ccdb4b6c40508fad7b31b4bb072d65e83a9b517f",
+  "nouveautes": "Dans « Nous deux », on écrit tout de suite : nos derniers mots sont juste en dessous."
 }
