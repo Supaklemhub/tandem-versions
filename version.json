@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "0.31.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-71.apk",
-  "taille": 5873450,
-  "sha256": "3a944e1127d3fb7f8a304c1e91fabe8487fbe3c7114185a781df2cd47b35a246",
-  "nouveautes": "Aujourd'hui reste sur aujourd'hui : en bas, seulement ce que l'autre a de prévu dans la journée, pour lui donner un coup de main."
+  "versionCode": 72,
+  "versionName": "0.32.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-72.apk",
+  "taille": 5929194,
+  "sha256": "f2872efa1c9004af8e32f814b29d8a2b694a388d28e9d6f40aea87220bcbf9b7",
+  "nouveautes": "Nouvel onglet Comptes : vos échéances du mois (loyer, EDF…), et chacun pointe d'un geste quand c'est passé. Santé se retrouve en haut de Plus."
 }
