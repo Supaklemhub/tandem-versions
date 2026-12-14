@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.29.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-67.apk",
-  "taille": 5824474,
-  "sha256": "22402b66f32ee9a0e3c3e134e42b2f40857b8cb291f0edc15cf3d3a66e6ae6ee",
-  "nouveautes": "Aujourd'hui s'allège : moins de cartes, plus d'air, et l'essentiel tout de suite sous les yeux."
+  "versionCode": 68,
+  "versionName": "0.30.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-68.apk",
+  "taille": 5827242,
+  "sha256": "3229a58f6490b22cdcabb0b3ee815fd96ff4c05ce2896314f2a23e34b38f39f6",
+  "nouveautes": "Chaque tâche cochée a droit à sa petite fête, et ce qui attend n'est jamais grave : profitez de vos moments libres."
 }
