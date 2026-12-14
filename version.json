@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "0.32.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-72.apk",
-  "taille": 5929194,
-  "sha256": "f2872efa1c9004af8e32f814b29d8a2b694a388d28e9d6f40aea87220bcbf9b7",
-  "nouveautes": "Nouvel onglet Comptes : vos échéances du mois (loyer, EDF…), et chacun pointe d'un geste quand c'est passé. Santé se retrouve en haut de Plus."
+  "versionCode": 75,
+  "versionName": "0.33.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-75.apk",
+  "taille": 5987134,
+  "sha256": "eec2076e934630eaf3c8b4579b60a497eb3b24301c785225ab94b7024c2570d4",
+  "nouveautes": "Tandem s'habille de verre : cartes translucides et floutées, lueurs douces, prénoms en pastel, un nouveau thème Aurore, et l'on passe d'un onglet ou d'un volet à l'autre d'un simple glissement du doigt."
 }
