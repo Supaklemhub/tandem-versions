@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "0.34.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-78.apk",
-  "taille": 6019302,
-  "sha256": "6236000d6a7e1ce2826a6caa166c4e2c1fa8ef0e98e8927bb4d0212c8b7954ff",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Nos envies » remonte juste sous nos mots, et bat comme un petit cœur.\n❤️"
+  "versionCode": 79,
+  "versionName": "0.34.3",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-79.apk",
+  "taille": 6020522,
+  "sha256": "56644c8c86c378ef2e3094a1435b533a66406f7cb99d2949b26740dd4fb060d7",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe coffre-fort s'affiche en liste, avec la date de chaque papier, ou en aperçus.\n❤️"
 }
