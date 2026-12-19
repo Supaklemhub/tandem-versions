@@ -1,8 +1,8 @@
 {
-  "versionCode": 89,
-  "versionName": "0.40.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-89.apk",
-  "taille": 6166042,
-  "sha256": "05f13f8f08d24c3a683d8220999e4232f254df763dcf3afb5f4e90923b909a80",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nNos envies : on peut ajouter des détails, remplis tout seuls quand on colle un lien.\nUne nouvelle rubrique dans nos envies 😏\nSi tu oublies ton traitement, je peux te le rappeler d'un geste.\n❤️"
+  "versionCode": 90,
+  "versionName": "0.40.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-90.apk",
+  "taille": 6167462,
+  "sha256": "f4df199ac7df1954a117093a94d19b3084d48eef8dea5ace9f16c793b37e2b2a",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe prix total de la liste de courses, bien visible, qui monte à chaque article ajouté.\n❤️"
 }
