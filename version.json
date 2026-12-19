@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
-  "versionName": "0.40.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-90.apk",
-  "taille": 6167462,
-  "sha256": "f4df199ac7df1954a117093a94d19b3084d48eef8dea5ace9f16c793b37e2b2a",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe prix total de la liste de courses, bien visible, qui monte à chaque article ajouté.\n❤️"
+  "versionCode": 91,
+  "versionName": "0.40.2",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-91.apk",
+  "taille": 6185962,
+  "sha256": "b3c426040420b52d1c91eea3cfdf17ca2f2955881f03170f6a5f6759d14549db",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vers les courses » prend maintenant les repas des 7 prochains jours, même ceux de la semaine suivante.\nLes repas d'aujourd'hui déjà passés ne sont plus proposés, et ce qu'on a acheté ces derniers jours est décoché.\nUn plat écrit à la main est reconnu s'il porte le nom d'une de nos recettes, et un plat sans recette est signalé.\nUne recherche dans nos recettes, par nom ou par ingrédient.\n❤️"
 }
