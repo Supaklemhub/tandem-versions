@@ -1,8 +1,8 @@
 {
-  "versionCode": 97,
-  "versionName": "0.44.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-97.apk",
-  "taille": 6226554,
-  "sha256": "36d589ef80ed12a802c222417597dc70b4036a2829a5d5f62f6f8b3b07e5aef0",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Ajouter » demande maintenant : une chose à faire, ou un rendez-vous ?\nUne tâche peut avoir une heure précise (« À 11:30 »), avec un petit rappel 5 minutes avant.\nLes événements s'appellent désormais des rendez-vous, avec une phrase pour faire la différence.\n❤️"
+  "versionCode": 98,
+  "versionName": "0.44.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-98.apk",
+  "taille": 6243358,
+  "sha256": "87207dee991a4e05ce47312069d1baadf3da688253af49c836dfdf124458fd40",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa fenêtre « Ajouter » garde la même taille, et son bouton reste toujours visible au-dessus du clavier.\nLa fiche d'une tâche est mieux ajustée : plus de grand vide, rien de caché derrière « Enregistrer ».\n❤️"
 }
