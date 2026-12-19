@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "0.37.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-82.apk",
-  "taille": 6116382,
-  "sha256": "ceeb1f10291b0da7765f4a7afd0376d61b18ecd78251fb8c03c493f22c4fdbf2",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuelques petites améliorations un peu partout.\n❤️"
+  "versionCode": 85,
+  "versionName": "0.38.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-85.apk",
+  "taille": 6121922,
+  "sha256": "284af93e757dbc1cb191bf6eec2aeea4a6eb8f58c181c0b30fb2fbf3b1b601f2",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa check-list d'une tâche s'affiche directement dans Aujourd'hui, en dessous de la tâche.\nDans une tâche à deux, chacun peut dire « Je prends » sur une partie de la check-list.\n❤️"
 }
