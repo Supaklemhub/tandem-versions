@@ -1,8 +1,8 @@
 {
-  "versionCode": 87,
-  "versionName": "0.39.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-87.apk",
-  "taille": 6145338,
-  "sha256": "8a512e61bb16d25e5bef8e6b93774f9c2e4de1ac86050c9d0c990553f7be1392",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDe nouvelles petites icônes, plus douces et assorties au thème.\n❤️"
+  "versionCode": 88,
+  "versionName": "0.39.2",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-88.apk",
+  "taille": 6161722,
+  "sha256": "d63d55468dd89df48b482620e29f5e8e9d10ff0ba8bc7c0045dea5a1a6c5506f",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nUn traitement disparaît de la journée une fois toutes ses prises cochées.\n❤️"
 }
