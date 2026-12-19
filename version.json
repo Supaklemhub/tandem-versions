@@ -1,8 +1,8 @@
 {
-  "versionCode": 88,
-  "versionName": "0.39.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-88.apk",
-  "taille": 6161722,
-  "sha256": "d63d55468dd89df48b482620e29f5e8e9d10ff0ba8bc7c0045dea5a1a6c5506f",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nUn traitement disparaît de la journée une fois toutes ses prises cochées.\n❤️"
+  "versionCode": 89,
+  "versionName": "0.40.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-89.apk",
+  "taille": 6166042,
+  "sha256": "05f13f8f08d24c3a683d8220999e4232f254df763dcf3afb5f4e90923b909a80",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nNos envies : on peut ajouter des détails, remplis tout seuls quand on colle un lien.\nUne nouvelle rubrique dans nos envies 😏\nSi tu oublies ton traitement, je peux te le rappeler d'un geste.\n❤️"
 }
