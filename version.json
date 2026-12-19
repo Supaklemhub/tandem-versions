@@ -1,8 +1,8 @@
 {
-  "versionCode": 93,
-  "versionName": "0.42.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-93.apk",
-  "taille": 6193238,
-  "sha256": "af3ab78e08cb865b8b5de72f0076ea020e465f9b4953a3a5e7d13f75582a66fd",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDe nouvelles icônes dessinées rien que pour nous, et une barre du bas plus douce.\nLes cartes arrivent en douceur et la coche se dessine quand une tâche est faite.\nDes petits mots de bienveillance quand la journée est calme : on écoute les oiseaux, on va faire un tour en forêt.\nDes pages vides plus jolies et une attente plus douce au chargement.\n❤️"
+  "versionCode": 94,
+  "versionName": "0.43.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-94.apk",
+  "taille": 6215466,
+  "sha256": "e90623c9817fdbad89f65c8c434a0c5b1b3734c6807b9dd85062c2e092accd42",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes fiches des tâches et des rendez-vous sont plus claires, rangées en petites cartes.\nUne check-list plus jolie : des ronds à cocher et une barre qui avance.\nL'agenda ne montre plus ce qui est déjà passé.\nAujourd'hui ne montre plus que demain, en une petite carte.\nDes animations plus visibles à l'ouverture.\n❤️"
 }
