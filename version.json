@@ -1,8 +1,8 @@
 {
-  "versionCode": 98,
-  "versionName": "0.44.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-98.apk",
-  "taille": 6243358,
-  "sha256": "87207dee991a4e05ce47312069d1baadf3da688253af49c836dfdf124458fd40",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa fenêtre « Ajouter » garde la même taille, et son bouton reste toujours visible au-dessus du clavier.\nLa fiche d'une tâche est mieux ajustée : plus de grand vide, rien de caché derrière « Enregistrer ».\n❤️"
+  "versionCode": 99,
+  "versionName": "0.45.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-99.apk",
+  "taille": 6244170,
+  "sha256": "bd5b3f2b8c56084a3e0f0bf55b9672623b6f34b7ede5ef442a78b26d66c95368",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes tâches qui reviennent peuvent avoir une heure, avec un rappel 5 minutes avant.\nDans l'agenda, les tâches à heure se rangent entre les rendez-vous.\nLe résumé du matin cite les tâches à heure de la journée.\nUne tâche à heure encore en attente nous prévient tous les deux.\nPour un rendez-vous ajouté rapidement, on choisit déjà pour qui c'est.\n« Une sortie » se trouve avec les rendez-vous, et « Une envie » tout en bas.\nPlus de couleurs dans « En attente » et les modèles.\n❤️"
 }
