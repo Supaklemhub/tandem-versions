@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "0.34.3",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-79.apk",
-  "taille": 6020522,
-  "sha256": "56644c8c86c378ef2e3094a1435b533a66406f7cb99d2949b26740dd4fb060d7",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe coffre-fort s'affiche en liste, avec la date de chaque papier, ou en aperçus.\n❤️"
+  "versionCode": 80,
+  "versionName": "0.35.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-80.apk",
+  "taille": 6025034,
+  "sha256": "62d0076d37d8557878cb7dcfadc8b7706b85d0984f01d2ce86779e13f7d48d4f",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes éléments d'une check-list se cochent directement dans Aujourd'hui.\nLes tâches de demain et de la semaine sont visibles dans Aujourd'hui et l'Agenda.\nLe merci se fait en une petite ligne en bas, qui disparaît une fois dit.\nUne marge différente pour l'aller et le retour, et une durée de 0 minute possible.\nPrévenir l'établissement laisse une tâche faite, pour que l'autre le sache.\nLes liens de nos envies s'ouvrent enfin, et les recettes sont en haut des menus.\nDes transitions plus douces, et la veille de l'autre n'est plus annoncée absente à tort.\n❤️"
 }
