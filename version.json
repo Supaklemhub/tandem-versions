@@ -1,8 +1,8 @@
 {
-  "versionCode": 86,
-  "versionName": "0.39.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-86.apk",
-  "taille": 6145350,
-  "sha256": "876b6540632d175b574e79a3c47471c12c7fd609630b1a3a644ca1cd6ebf6327",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes médicaments du jour se cochent directement dans Aujourd'hui.\nGlisser une tâche vers la droite : c'est fait. Vers la gauche : plus tard.\nAppui long sur un élément de check-list : « Pas cette fois » ou « Le faire demain ».\nOn peut changer l'heure de départ directement dans la tâche.\nCourses : seul le rond coche l'article (ou un glissement), toucher le nom ouvre sa fiche.\nUne petite notification quand l'un de nous ajoute une envie.\nDans le widget, toucher une tâche l'ouvre dans Tandem.\n❤️"
+  "versionCode": 87,
+  "versionName": "0.39.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-87.apk",
+  "taille": 6145338,
+  "sha256": "8a512e61bb16d25e5bef8e6b93774f9c2e4de1ac86050c9d0c990553f7be1392",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDe nouvelles petites icônes, plus douces et assorties au thème.\n❤️"
 }
