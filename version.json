@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "0.52.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-118.apk",
-  "taille": 6677042,
-  "sha256": "a745690f7be2b53af10242fa959b76aee07f9b5f2eba07d6926a03da145c76ee",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nRajout d'une sauvegarde de tout notre foyer, chiffrée, à ranger sur Google Drive (Plus, puis la roue crantée).\n❤️"
+  "versionCode": 119,
+  "versionName": "0.53.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-119.apk",
+  "taille": 6703954,
+  "sha256": "4a3347753d8862fa55a1a9259384b96cf02c47136aafba924125507f96db7212",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nRajout de « Vider ma tête » (dans le +) : tu dis tout en vrac au micro, et Tandem range en tâches, rendez-vous et courses.\n❤️"
 }
