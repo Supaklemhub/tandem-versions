@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "0.48.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-105.apk",
-  "taille": 6474162,
-  "sha256": "c511a7147938d21e0194b006d0bf8e2fd89ce1b91731fb3976ed0ac7377b6580",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nUne note sur la journée de Ylan (un rendez-vous, une nuit agitée…).\nLes mots pour Ylan sont rangés par jour, avec les précédents à déplier.\nUn « pourquoi » à côté de son avis sur une demande.\nUn rendez-vous peut se cocher « C'est fait » dans Aujourd'hui.\n❤️"
+  "versionCode": 106,
+  "versionName": "0.48.2",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-106.apk",
+  "taille": 6491430,
+  "sha256": "73a880507fdf4f8f213223a5995336505f8ed8ae9b42c57e9ea37e4a41a203e4",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe traitement du jour ne compte plus comme oublié avant son heure.\nDans le chemin, les prises pas cochées sont listées et peuvent être rattrapées.\n❤️"
 }
