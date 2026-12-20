@@ -1,8 +1,8 @@
 {
-  "versionCode": 106,
-  "versionName": "0.48.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-106.apk",
-  "taille": 6491430,
-  "sha256": "73a880507fdf4f8f213223a5995336505f8ed8ae9b42c57e9ea37e4a41a203e4",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe traitement du jour ne compte plus comme oublié avant son heure.\nDans le chemin, les prises pas cochées sont listées et peuvent être rattrapées.\n❤️"
+  "versionCode": 107,
+  "versionName": "0.48.3",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-107.apk",
+  "taille": 6494082,
+  "sha256": "38c55b20950bd5083b2c6d08ed58af190d83e3d5532cd2cc08f81e3a51f3f5d3",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans le chemin de Ylan et ton carnet, chaque jour se rouvre en détail : il suffit de le toucher dans le calendrier.\nLes sept derniers jours sont aussi listés en haut, avec leurs notes.\n❤️"
 }
