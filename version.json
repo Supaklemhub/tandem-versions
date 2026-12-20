@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "0.49.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-109.apk",
-  "taille": 6567894,
-  "sha256": "11065fae012a2d4c37a81f636ae0f3b42a1d8fad1cd879b47f7613693580fb3b",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nSous la note du jour de Ylan et sous la tienne, « S'en souvenir pour le prochain rendez-vous » la range dans la préparation, avec sa date.\nÇa marche aussi en rouvrant un jour passé dans le chemin : on la complète tous les deux au fil des jours.\n❤️"
+  "versionCode": 110,
+  "versionName": "0.50.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-110.apk",
+  "taille": 6632610,
+  "sha256": "a20f0e8fb467adc6f41c8f718e32fabb56d53bdbcf435d73fd080c2d40a712f9",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nNouvelle tuile « Véhicules » dans Plus : la voiture et la moto, leurs prochains rendez-vous (contrôle technique, révision, assurance…) et les frais à venir.\nUne fois un entretien fait, le suivant se prévoit tout seul, et on peut le mettre dans l'agenda.\nUn petit rappel arrive une semaine avant, puis la veille.\nLes volets glissent plus en douceur, avec une petite pastille qui suit le doigt.\n❤️"
 }
