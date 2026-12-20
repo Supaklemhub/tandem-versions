@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "0.54.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-120.apk",
-  "taille": 6725074,
-  "sha256": "fc79bafe0146e6d2de43bd8510bb90266e399351959803121ea1ec14975d7a2c",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n57 nouvelles recettes dans Menus (curry, couscous, gratins, poissons…), à ajouter d'un geste.\nDes repas « petit budget » pour les fins de mois, en vert dans nos recettes, avec un filtre pour les retrouver.\nToutes les recettes ont maintenant leurs étapes, et s'ouvrent comme un livre de cuisine pour les suivre en cuisinant.\n❤️"
+  "versionCode": 121,
+  "versionName": "0.54.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-121.apk",
+  "taille": 6726490,
+  "sha256": "ba6e796ea1fc5212c8309b4d0d5a9a27eeb5bfab26fb3f9e3f95fab645dec3e7",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand tu choisis un repas, les recettes « petit budget » sont en vert, avec un bouton pour ne voir qu'elles.\nLe nombre de couverts dit maintenant qui est compté, ou s'il a été fixé à la main pour ce repas.\n❤️"
 }
