@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "0.49.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-108.apk",
-  "taille": 6550214,
-  "sha256": "f164be362fdb8048c8b0a4e407f107f5e4ff1ba368eabb611c385c778bd5ba0b",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nRajout d'une fiche pour préparer les rendez-vous médicaux de Ylan : points à aborder, dates qui comptent, nos remarques et nos questions.\nTu peux aussi préparer les tiens, depuis ton carnet : ta fiche reste à toi, sauf si tu choisis de me la partager.\nLe jour du rendez-vous, il suffit de le toucher dans Aujourd'hui pour ouvrir la fiche et cocher ce qui a été dit.\nLa fiche s'envoie au praticien en PDF, avec le résumé du chemin parcouru.\n❤️"
+  "versionCode": 109,
+  "versionName": "0.49.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-109.apk",
+  "taille": 6567894,
+  "sha256": "11065fae012a2d4c37a81f636ae0f3b42a1d8fad1cd879b47f7613693580fb3b",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nSous la note du jour de Ylan et sous la tienne, « S'en souvenir pour le prochain rendez-vous » la range dans la préparation, avec sa date.\nÇa marche aussi en rouvrant un jour passé dans le chemin : on la complète tous les deux au fil des jours.\n❤️"
 }
