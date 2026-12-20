@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "0.50.4",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-114.apk",
-  "taille": 6635070,
-  "sha256": "5c0f10426fd855d0e35d12c3a96f80cc7de5d72ba1186497fe7c32426ad34016",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nPlus de bandeau sombre en haut des écrans : le décor va jusqu'en haut, comme dans Santé.\nUne flèche pour revenir en arrière dans Santé.\nUn nouvel en-tête pour l'onglet Plus, plus doux.\n❤️"
+  "versionCode": 115,
+  "versionName": "0.50.5",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-115.apk",
+  "taille": 6635066,
+  "sha256": "2f7f30da3696c05f7cb87b3284d8a6fb8e45d6bde12d3170eef41388756ec61e",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans Véhicules, la carte du haut prend les couleurs de notre thème.\n❤️"
 }
