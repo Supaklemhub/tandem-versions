@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "0.56.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-125.apk",
-  "taille": 6756406,
-  "sha256": "1a723ac7e1ebb687a1ebeab8af12beb233af826ec7763cbdb4071a4d9b8ede58",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vider ma tête » a maintenant son propre bouton micro, en bas à gauche d'Aujourd'hui.\nUn appui long sur l'icône de Tandem le propose aussi directement.\n❤️"
+  "versionCode": 126,
+  "versionName": "0.57.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-126.apk",
+  "taille": 6759310,
+  "sha256": "23659627ead0ba735df2f01ea48233d00b01b8a9b9fd85964409160502704b76",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans les demandes de Ylan, on peut maintenant rappeler à l'autre qu'on attend son avis, au bout d'une journée.\nTu verras « Jonathan attend ton avis » sur la demande concernée.\n❤️"
 }
