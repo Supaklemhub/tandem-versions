@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "0.58.3",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-131.apk",
-  "taille": 6797526,
-  "sha256": "1b58bc125ca55f9411777f99cc89856509b21cfb900f6c9a360c7368ce8aedff",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vider ma tête » sépare mieux les courses (« du café du lait du chocolat » donne trois articles) et recolle les phrases coupées par une pause.\nLe bouton « Ranger tout ça » n'apparaît que lorsqu'il y a quelque chose à ranger.\n❤️"
+  "versionCode": 132,
+  "versionName": "0.59.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-132.apk",
+  "taille": 6817358,
+  "sha256": "5adca859ecbbdaaa223fd4734a4779241a807ef1b1a9f9c657682cb8a02cc755",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nAvant les vacances scolaires, Tandem propose de mettre les routines en pause (salle, orthophoniste…), elles reprennent toutes seules à la rentrée.\nLes poubelles : dans Organiser, choisis les bacs et leur jour, une tâche arrive la veille au soir.\n« Pas la force aujourd'hui ? » sous tes tâches : les confier, les décaler à demain ou juste les replier.\n❤️"
 }
