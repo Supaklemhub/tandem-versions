@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "0.56.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-124.apk",
-  "taille": 6755630,
-  "sha256": "f951481c7d053d7f50c1e01673513bbfdb80a0ad1dc0628186c3ef6d23f025c4",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nNouveau volet « Placard » dans Alimentation : épicerie, entretien et salle de bain, un geste et c'est sur la liste.\nTandem apprend à quel rythme on rachète le dentifrice ou la lessive, et propose « Bientôt à racheter ? ».\nEn magasin, il te souffle « Pendant que tu y es ? ».\n❤️"
+  "versionCode": 125,
+  "versionName": "0.56.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-125.apk",
+  "taille": 6756406,
+  "sha256": "1a723ac7e1ebb687a1ebeab8af12beb233af826ec7763cbdb4071a4d9b8ede58",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vider ma tête » a maintenant son propre bouton micro, en bas à gauche d'Aujourd'hui.\nUn appui long sur l'icône de Tandem le propose aussi directement.\n❤️"
 }
