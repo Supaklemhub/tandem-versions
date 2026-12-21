@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "0.58.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-130.apk",
-  "taille": 6781142,
-  "sha256": "895a8dd38244b92b8d261474513b68b954c58e01e2b0a3bdfab8eeb13770b245",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vider ma tête » comprend mieux les courses : « il faut du café », « du pain pour les courses », ou « du café » suivi de « courses ».\n❤️"
+  "versionCode": 131,
+  "versionName": "0.58.3",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-131.apk",
+  "taille": 6797526,
+  "sha256": "1b58bc125ca55f9411777f99cc89856509b21cfb900f6c9a360c7368ce8aedff",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vider ma tête » sépare mieux les courses (« du café du lait du chocolat » donne trois articles) et recolle les phrases coupées par une pause.\nLe bouton « Ranger tout ça » n'apparaît que lorsqu'il y a quelque chose à ranger.\n❤️"
 }
