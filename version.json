@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "0.60.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-133.apk",
-  "taille": 6863678,
-  "sha256": "cc64178127220748746bd8587abc55e8310fcc6226e75fb4fd7b511193151dd3",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans Comptes, un nouveau volet « Dettes » : ce qu'il reste à rembourser, la mensualité et la date de fin prévue.\nUn bouton « J'ai versé » pour noter chaque remboursement, et la barre avance petit à petit.\n❤️"
+  "versionCode": 134,
+  "versionName": "0.61.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-134.apk",
+  "taille": 6869722,
+  "sha256": "a6752546d1dd4cbff64fdfa658b92fd31be0a3c59e4dfbdcdf3204c9cb5e5f4b",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nUn rappel la veille de chaque mensualité des dettes (on peut le couper dans la fiche).\nLes médicaments « si besoin » (en cas de stress) : on choisit la dose et on note la prise d'un geste.\nChaque prise en plus est gardée dans le suivi, jour par jour, et dans le résumé pour le médecin.\n❤️"
 }
