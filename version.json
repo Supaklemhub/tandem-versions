@@ -1,8 +1,8 @@
 {
-  "versionCode": 128,
-  "versionName": "0.58.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-128.apk",
-  "taille": 6781142,
-  "sha256": "80be04466e30a0db4eea19cd6baacda79e62eac36155af0ec4403c95efb8744e",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nOn peut mettre une routine en pause pour les vacances : les rendez-vous de ces jours-là disparaissent de l'agenda, et tout reprend après.\n❤️"
+  "versionCode": 129,
+  "versionName": "0.58.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-129.apk",
+  "taille": 6781138,
+  "sha256": "e582fea83cc37dc8dae9b35f8f8451979758a02daf4a7721fb74fe3387300a35",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\n« Vider ma tête » garde l'essentiel : « prendre rendez-vous chez le coiffeur demain car là ça va pas du tout » devient simplement « Prendre rendez-vous chez le coiffeur », pour demain.\n❤️"
 }
