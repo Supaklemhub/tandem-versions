@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "0.55.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-122.apk",
+  "versionCode": 123,
+  "versionName": "0.55.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-123.apk",
   "taille": 6731330,
-  "sha256": "78e3cd66a285856f4c1585b19b202108576fd56b9b6ebbd5af2adbe29948d933",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nVers 17 h, s'il n'y a rien de prévu pour le dîner, Tandem te propose trois idées faciles (en un geste, c'est le repas du soir).\nLes idées tiennent compte de ce qu'on vient d'acheter, et des petits budgets en fin de mois.\nOn peut couper ce petit rappel dans Plus → Notifications.\n❤️"
+  "sha256": "b0456bea9869f73762f1049805eb68d2c15604052a6d7e83d0fab43e31f3199b",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nL'onglet de Ylan a maintenant sa propre couleur, pour le reconnaître d'un coup d'œil.\nEn revenant sur l'onglet de Ylan, on retombe toujours sur aujourd'hui (et plus sur hier).\n❤️"
 }
