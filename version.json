@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "0.64.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-138.apk",
-  "taille": 6913278,
-  "sha256": "70952cda4d4bd9bc736bf23b51b7691362924962ae9129b91a9a97321d26d1bc",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand on choisit qui cuisine ce soir, le choix s'affiche tout de suite.\n❤️"
+  "versionCode": 139,
+  "versionName": "0.65.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-139.apk",
+  "taille": 6936154,
+  "sha256": "96aad3a4a89611d12d4a6abbec34d4a4172b1aa6712e4189e7030e3c28a917e1",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand le frigo est plein, tu peux dire « Pas besoin » pour les courses prévues.\nDans « Vider ma tête », tu peux dire « ce soir on mange… » : le repas se met au menu, avec les ingrédients à acheter.\nLe fond animé est plus léger, pour que tout soit plus fluide sur ton téléphone.\n❤️"
 }
