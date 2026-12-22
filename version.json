@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "0.71.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-153.apk",
-  "taille": 7395966,
-  "sha256": "9eb4fdea7693ba5cdc54d785679423b02949d4e50440541f2fab94dd7ea11bae",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans les courses, dès les premières lettres, nos articles apparaissent avec leur prix : plus besoin de tout retaper.\nUn même produit peut exister en plusieurs formats, chacun à son prix (la crème en 25 cl, 50 cl ou 1 L).\nDans les menus, tu commences à écrire un plat et nos recettes se proposent toutes seules.\n❤️"
+  "versionCode": 154,
+  "versionName": "0.71.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-154.apk",
+  "taille": 7396074,
+  "sha256": "15ad9c30d07b04307710fdf32f66084cf9445eef260b4fdab48c7de73f5fbf3c",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nElle devrait être plus légère sur ton téléphone et répondre plus vite quand tu la touches.\n❤️"
 }
