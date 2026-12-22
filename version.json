@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "0.66.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-140.apk",
-  "taille": 6938922,
-  "sha256": "4f47e97832e7285d07447a6d9612a52f73226216ef3608abd1679653a7448046",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nL'agenda s'ouvre sur la journée, et il y a maintenant une vue du mois entier avec une pastille de couleur pour chacun.\nLes vacances scolaires apparaissent dans le mois.\nPendant les vacances, les midis de la semaine s'ajoutent aux menus, et on peut prévoir des restes pour tous les midis d'un geste.\nPendant les vacances, l'appli ne propose plus de prévenir l'établissement.\nLes cartes de l'agenda apparaissent toutes ensemble, en douceur.\n❤️"
+  "versionCode": 141,
+  "versionName": "0.66.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-141.apk",
+  "taille": 6941450,
+  "sha256": "6dda252c37e55919ff96732e4f612a4bf86f88eec2b15a8f25c256f8c8d57d01",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nSur Aujourd'hui, toutes les cartes apparaissent ensemble, en douceur, sans rien qui bouge après.\nLes anniversaires et les dates importantes s'affichent dans la journée de l'agenda.\nPour une dette, on choisit combien on rembourse par mois ou en combien de fois, et l'autre se calcule tout seul.\n❤️"
 }
