@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "0.67.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-143.apk",
-  "taille": 6992234,
-  "sha256": "875f5d6a468447b2a75856062c9ffd2164752a0171322f636606dd19440efd9a",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa journée commence maintenant par le réveil : comment il s'est passé, et le rituel du matin.\nLa question sur la journée arrive à la fin, pour le soir.\nC'est pareil pour Ylan et dans « Pour moi ».\n❤️"
+  "versionCode": 144,
+  "versionName": "0.67.2",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-144.apk",
+  "taille": 6994302,
+  "sha256": "3aaf829bf67f1f59510e0361fa879cf51674c18b4029b058eba325b81634712d",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa journée se termine maintenant par le coucher : comment Ylan s'est endormi, et pour toi, comment tu te sentais juste avant de dormir.\nLe réveil et le coucher sont aussi dans le résumé pour le médecin.\n❤️"
 }
