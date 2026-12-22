@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "0.65.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-139.apk",
-  "taille": 6936154,
-  "sha256": "96aad3a4a89611d12d4a6abbec34d4a4172b1aa6712e4189e7030e3c28a917e1",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand le frigo est plein, tu peux dire « Pas besoin » pour les courses prévues.\nDans « Vider ma tête », tu peux dire « ce soir on mange… » : le repas se met au menu, avec les ingrédients à acheter.\nLe fond animé est plus léger, pour que tout soit plus fluide sur ton téléphone.\n❤️"
+  "versionCode": 140,
+  "versionName": "0.66.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-140.apk",
+  "taille": 6938922,
+  "sha256": "4f47e97832e7285d07447a6d9612a52f73226216ef3608abd1679653a7448046",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nL'agenda s'ouvre sur la journée, et il y a maintenant une vue du mois entier avec une pastille de couleur pour chacun.\nLes vacances scolaires apparaissent dans le mois.\nPendant les vacances, les midis de la semaine s'ajoutent aux menus, et on peut prévoir des restes pour tous les midis d'un geste.\nPendant les vacances, l'appli ne propose plus de prévenir l'établissement.\nLes cartes de l'agenda apparaissent toutes ensemble, en douceur.\n❤️"
 }
