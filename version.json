@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "0.67.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-144.apk",
+  "versionCode": 145,
+  "versionName": "0.67.3",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-145.apk",
   "taille": 6994302,
-  "sha256": "3aaf829bf67f1f59510e0361fa879cf51674c18b4029b058eba325b81634712d",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa journée se termine maintenant par le coucher : comment Ylan s'est endormi, et pour toi, comment tu te sentais juste avant de dormir.\nLe réveil et le coucher sont aussi dans le résumé pour le médecin.\n❤️"
+  "sha256": "1fa9cfcd079eae5e1acc5471fe1b40403216e6acb25ae98f4bf1018b96e9df2b",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans la journée de Ylan et dans « Pour moi », ce que tu touches s'affiche tout de suite, même quand le réseau est lent.\n❤️"
 }
