@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "0.70.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-151.apk",
-  "taille": 7373750,
-  "sha256": "222ccbc8c1d34c5665349dcb88a6469e6fc46450af8c46f887eda14304293b9c",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans ton carnet, « Ranger les pages » te permet de les remettre dans l'ordre que tu veux, en les faisant glisser.\nQuand tu choisis de me partager ton carnet « Pour moi », je vois ta journée plus en détail.\n❤️"
+  "versionCode": 152,
+  "versionName": "0.70.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-152.apk",
+  "taille": 7376650,
+  "sha256": "7a7e58ef37d56130dff30e3db2c070d37f39ea08571b5213d40c92d97f5959b5",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDepuis une recette, un bouton la met directement au menu de ce soir, ou d'un autre jour.\n« Vers les courses » ne réclame plus de recette pour les restes.\n❤️"
 }
