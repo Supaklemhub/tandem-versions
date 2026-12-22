@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "0.66.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-141.apk",
-  "taille": 6941450,
-  "sha256": "6dda252c37e55919ff96732e4f612a4bf86f88eec2b15a8f25c256f8c8d57d01",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nSur Aujourd'hui, toutes les cartes apparaissent ensemble, en douceur, sans rien qui bouge après.\nLes anniversaires et les dates importantes s'affichent dans la journée de l'agenda.\nPour une dette, on choisit combien on rembourse par mois ou en combien de fois, et l'autre se calcule tout seul.\n❤️"
+  "versionCode": 142,
+  "versionName": "0.67.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-142.apk",
+  "taille": 6988558,
+  "sha256": "7c6f8e9d28163e43b0024d15b86295101c448793a8e4610349224581d83e5a4e",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans Comptes, un nouvel onglet « Projets » pour mettre de côté pour les vacances ou un achat.\nOn dit combien et pour quand, et l'appli calcule ce qu'il faut mettre de côté chaque mois, ensemble ou chacun sa part.\nOn note « J'ai mis de côté » quand c'est fait, et un petit rappel chaque mois si on le souhaite.\n❤️"
 }
