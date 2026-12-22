@@ -1,8 +1,8 @@
 {
-  "versionCode": 142,
-  "versionName": "0.67.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-142.apk",
-  "taille": 6988558,
-  "sha256": "7c6f8e9d28163e43b0024d15b86295101c448793a8e4610349224581d83e5a4e",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans Comptes, un nouvel onglet « Projets » pour mettre de côté pour les vacances ou un achat.\nOn dit combien et pour quand, et l'appli calcule ce qu'il faut mettre de côté chaque mois, ensemble ou chacun sa part.\nOn note « J'ai mis de côté » quand c'est fait, et un petit rappel chaque mois si on le souhaite.\n❤️"
+  "versionCode": 143,
+  "versionName": "0.67.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-143.apk",
+  "taille": 6992234,
+  "sha256": "875f5d6a468447b2a75856062c9ffd2164752a0171322f636606dd19440efd9a",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa journée commence maintenant par le réveil : comment il s'est passé, et le rituel du matin.\nLa question sur la journée arrive à la fin, pour le soir.\nC'est pareil pour Ylan et dans « Pour moi ».\n❤️"
 }
