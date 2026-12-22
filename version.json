@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "0.68.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-147.apk",
-  "taille": 7330130,
-  "sha256": "d485e781c9ec2d6cafbab0d5756d7915e914b08669328452ac939d6edc98eca5",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nTon carnet : la feuille descend jusqu'au bout de la spirale.\nToucher n'importe où sur la page suffit pour commencer à écrire.\n❤️"
+  "versionCode": 148,
+  "versionName": "0.69.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-148.apk",
+  "taille": 7354198,
+  "sha256": "9bff6043340aebc93b73131d99b23384e3d31e4c2beb06b303905fd91d5ccf70",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans ton carnet, tes photos se glissent au milieu de ton texte, qui s'écrit tout autour.\nAppuie longtemps sur une photo pour la déplacer, touche-la pour changer sa taille et sa légende.\nUn bouton « Nouvelle page » pour en ajouter, et les pages se tournent comme dans un vrai carnet.\nTouche une page pour la reprendre.\n❤️"
 }
