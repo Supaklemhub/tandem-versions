@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "0.69.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-149.apk",
-  "taille": 7354194,
-  "sha256": "e962bf3d80f22edcd6f3e694990945c9c8bac01403d511890d2531de7ce6b9bb",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes pages de ton carnet se tournent maintenant lentement, tout en douceur.\n❤️"
+  "versionCode": 150,
+  "versionName": "0.69.2",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-150.apk",
+  "taille": 7354198,
+  "sha256": "2d509779b98efce6a1523b6f68bd1c27efa16d0f60703da0a0621b61d6e3242e",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes pages de ton carnet se plient maintenant sous ton doigt, comme une vraie feuille de papier.\n❤️"
 }
