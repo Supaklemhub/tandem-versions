@@ -1,8 +1,8 @@
 {
-  "versionCode": 156,
-  "versionName": "0.72.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-156.apk",
-  "taille": 7414662,
-  "sha256": "27a34567743b8f9f51598a05e1684595a6c71f6be918d642c49e977f30e84688",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nTa page et celle d'Ylan sont plus calmes : une question à la fois, selon l'heure.\nDes petits visages et des icônes à toucher à la place des mots, et le reste attend sur une ligne.\nElles sont aussi plus légères, elles devraient moins ramer.\n❤️"
+  "versionCode": 157,
+  "versionName": "0.73.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-157.apk",
+  "taille": 7418674,
+  "sha256": "351a4420e16db4a376894f2d8c58d704004a1da505bcc8414cef8de933db5fda",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nSur ta page et celle d'Ylan, chaque famille de choix a maintenant sa couleur.\nTouche une couleur pour voir les choix, ou appuie et glisse, comme pour les accents sur le clavier.\nUne seule question reste ouverte à la fois.\n❤️"
 }
