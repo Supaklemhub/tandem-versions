@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "0.68.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-146.apk",
-  "taille": 7330134,
-  "sha256": "cdf24ff9a9a06e224c86520b2eeeffdfe8f38929e28c39bd4b4c8663949c3ec6",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nTon « Carnet de chemins » : un carnet rien qu'à toi, avec ses pages, ses lignes et sa spirale.\nTu parles, et tes mots s'écrivent à la main sur la page.\nTu peux y coller tes photos comme des Polaroid, avec une légende et un petit tampon.\nTu ranges tes pages dans des intercalaires : balades, pensées, ce que tu aimes…\nPersonne ne le lit, sauf les pages où tu poses le ruban « Pour Jonathan ».\nTu le trouves dans Plus, dans « Pour moi », ou en appuyant longtemps sur l'icône de Tandem.\n❤️"
+  "versionCode": 147,
+  "versionName": "0.68.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-147.apk",
+  "taille": 7330130,
+  "sha256": "d485e781c9ec2d6cafbab0d5756d7915e914b08669328452ac939d6edc98eca5",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nTon carnet : la feuille descend jusqu'au bout de la spirale.\nToucher n'importe où sur la page suffit pour commencer à écrire.\n❤️"
 }
