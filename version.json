@@ -1,8 +1,8 @@
 {
-  "versionCode": 158,
-  "versionName": "0.73.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-158.apk",
-  "taille": 7435450,
-  "sha256": "1745d2755ae0e310f6f0b83bb1ab9ce46755136ab1a8cb52623ae2bc6140acaa",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe matin, seule la carte du matin est ouverte ; à partir de midi, c'est celle de la journée.\nUne carte remplie se replie toute seule, avec ta réponse sur la ligne. Touche-la pour la rouvrir.\n❤️"
+  "versionCode": 159,
+  "versionName": "0.73.2",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-159.apk",
+  "taille": 7435910,
+  "sha256": "ff4b6b30ab213412c1df21d7f817c8ab55ffb0256df743e363adb448be9702f6",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nNos deux téléphones se resynchronisent tout seuls quand la connexion a été coupée.\nOn peut remplir la même journée en même temps, sans s'effacer l'un l'autre.\n❤️"
 }
