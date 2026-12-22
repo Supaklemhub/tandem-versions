@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "0.69.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-150.apk",
-  "taille": 7354198,
-  "sha256": "2d509779b98efce6a1523b6f68bd1c27efa16d0f60703da0a0621b61d6e3242e",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes pages de ton carnet se plient maintenant sous ton doigt, comme une vraie feuille de papier.\n❤️"
+  "versionCode": 151,
+  "versionName": "0.70.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-151.apk",
+  "taille": 7373750,
+  "sha256": "222ccbc8c1d34c5665349dcb88a6469e6fc46450af8c46f887eda14304293b9c",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans ton carnet, « Ranger les pages » te permet de les remettre dans l'ordre que tu veux, en les faisant glisser.\nQuand tu choisis de me partager ton carnet « Pour moi », je vois ta journée plus en détail.\n❤️"
 }
