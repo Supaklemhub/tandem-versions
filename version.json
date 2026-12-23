@@ -1,8 +1,8 @@
 {
-  "versionCode": 160,
-  "versionName": "0.73.3",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-160.apk",
-  "taille": 7435910,
-  "sha256": "bc20e5cfe06f3460650b1b5d99f76a2399dcc7802610810c75f302ce90e48fbf",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nCe qu'on note est mieux protégé : plus de risque d'effacer une journée en touchant un choix juste à l'ouverture.\nOn peut compléter à deux une préparation, un véhicule ou un versement sans se gêner.\n❤️"
+  "versionCode": 161,
+  "versionName": "0.74.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-161.apk",
+  "taille": 7493098,
+  "sha256": "73a727fe1d067a31670e6f22b7cac0b86f9e63ab6a1c936335f5d3a47d9038b9",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans Plus, une nouvelle tuile « Animaux » pour les chats et les lapins.\nOn y range les croquettes, le foin, la litière et les vaccins, avec la date où il faut les renouveler.\nL'application nous prévient quand il est temps de commander, par exemple toutes les 3 semaines.\n❤️"
 }
