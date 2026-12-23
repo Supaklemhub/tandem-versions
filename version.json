@@ -1,8 +1,8 @@
 {
-  "versionCode": 165,
-  "versionName": "0.76.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-165.apk",
+  "versionCode": 166,
+  "versionName": "0.76.3",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-166.apk",
   "taille": 7701337,
-  "sha256": "e5ae465d503081f5063adc7e2c9fddeec32bee8cc0e662ba57feadec5fd3aefc",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nTu reçois de nouveau mes messages et les nouveautés, même quand ton téléphone ferme l'appli.\nL'appli est plus légère quand on s'écrit des petits mots.\n❤️"
+  "sha256": "63a097cb2b624ef8e8ac8051b3c3ab5f6fb3c1d12005d704a27fb4642691b0e1",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand on coche quelque chose, ça se voit tout de suite, même avec un réseau capricieux.\nL'écran Aujourd'hui ne reste plus bloqué sur d'anciennes informations.\n❤️"
 }
