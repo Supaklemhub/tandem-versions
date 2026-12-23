@@ -1,8 +1,8 @@
 {
-  "versionCode": 168,
-  "versionName": "0.77.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-168.apk",
+  "versionCode": 169,
+  "versionName": "0.77.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-169.apk",
   "taille": 7678329,
-  "sha256": "061a075cbfb6cc432246d06eb33d157fad725dcfc2c6da5f743ae13dc9366d4a",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nTes cartes et celles de Ylan sont revenues comme avant, avec tous les choix visibles d'un coup.\nCe que tu coches ou ajoutes se voit tout de suite, même quand le réseau est mauvais.\nQuand tu reviens dans l'appli, les nouvelles arrivent plus vite.\n❤️"
+  "sha256": "2d277c6074a2f2829e629c1fc0b8f934b70a98f36429c92b2c0589fa1f43f9b7",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes cartes sont plus jolies sur ton téléphone : plus de rectangle sombre à l'intérieur, et toujours aussi fluides.\n❤️"
 }
