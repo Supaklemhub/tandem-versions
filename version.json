@@ -1,8 +1,8 @@
 {
-  "versionCode": 170,
-  "versionName": "0.77.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-170.apk",
-  "taille": 7680337,
-  "sha256": "c024bd8c11ec447cc533c894ebaa13d0ebdfd3a18d053d6b40d6c1b3dd007ad4",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans les courses, le budget tient maintenant sur une ligne : touche-la pour tout voir, retouche pour refermer.\nLa liste arrive plus haut, presque sans faire défiler.\n❤️"
+  "versionCode": 171,
+  "versionName": "0.78.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-171.apk",
+  "taille": 11935749,
+  "sha256": "f202f5301b430631f847c581927bdf918eaf4313e99cc54e1a429a191b39d2e0",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLa liste des courses arrive sur ma montre : je coche au poignet, et tu vois tout comme avant.\nPour toi, rien ne change.\n❤️"
 }
