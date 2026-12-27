@@ -1,8 +1,8 @@
 {
-  "versionCode": 172,
-  "versionName": "0.79.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-172.apk",
-  "taille": 12190717,
-  "sha256": "ef7fc2f009c4bb7f1e7917e03aac6a58bcbf2e45e1f78981da763af677b28766",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nMa montre sait maintenant noter ce que je lui dis et me montrer ma journée.\nJe peux aussi t'envoyer un cœur depuis mon poignet.\nPour toi, rien ne change.\n❤️"
+  "versionCode": 173,
+  "versionName": "0.79.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-173.apk",
+  "taille": 12190697,
+  "sha256": "d70e7e4aec1ffb72c3880eae18ab35592732b392564e59e57f9f5b928a1a0fe1",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand on dicte « mettre du lait », il va tout seul dans la liste de courses.\nMa montre comprend maintenant bien ce que je lui dis.\n❤️"
 }
