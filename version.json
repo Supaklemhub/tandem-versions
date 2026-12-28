@@ -1,8 +1,8 @@
 {
-  "versionCode": 182,
-  "versionName": "0.84.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-182.apk",
-  "taille": 13041715,
-  "sha256": "8e225afd9195c288c930f4c8bf7974f540a99bc93820bf84501406e2772ba76a",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans ton espace, tu peux maintenant ajouter tes propres idées à celles qui te sont proposées. Je les vois seulement si tu partages ton carnet.\n❤️"
+  "versionCode": 183,
+  "versionName": "0.84.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-183.apk",
+  "taille": 13041719,
+  "sha256": "63619d481451eb771c0ce429182171979843bf75d328d1322d98ec0bbbdfd1b2",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes recettes importées n'ajoutent plus de drôles d'articles à la liste de courses.\n❤️"
 }
