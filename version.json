@@ -1,8 +1,8 @@
 {
-  "versionCode": 181,
-  "versionName": "0.83.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-181.apk",
-  "taille": 13021851,
-  "sha256": "e7d777319a0aebb0307f1612f430a717416c2e355a0c2e2512df228be1259fd5",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nUne petite réparation en coulisses.\n❤️"
+  "versionCode": 182,
+  "versionName": "0.84.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-182.apk",
+  "taille": 13041715,
+  "sha256": "8e225afd9195c288c930f4c8bf7974f540a99bc93820bf84501406e2772ba76a",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans ton espace, tu peux maintenant ajouter tes propres idées à celles qui te sont proposées. Je les vois seulement si tu partages ton carnet.\n❤️"
 }
