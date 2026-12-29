@@ -1,8 +1,8 @@
 {
-  "versionCode": 184,
-  "versionName": "0.84.2",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-184.apk",
-  "taille": 13042951,
-  "sha256": "fd7fdb5d0f60b3c9d3b8e16004df59813f8ae906d4399e12024e92c765bc7ec0",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLes choses à prévoir arrivent directement dans tes tâches du jour.\nUn toucher suffit pour retrouver une tâche déjà créée.\n❤️"
+  "versionCode": 185,
+  "versionName": "0.85.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-185.apk",
+  "taille": 13072263,
+  "sha256": "4ca6c0ea866b2aa7fcf0165e3e81a17b2475aa07675a19c01d40369f8cb86ece",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe matin, je peux te dire quand ton café est servi, et tu me réponds d'un geste.\nUn papier reçu sur WhatsApp se range dans le Coffre-fort : Partager, puis Tandem.\n❤️"
 }
