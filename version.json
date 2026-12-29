@@ -1,8 +1,8 @@
 {
-  "versionCode": 185,
-  "versionName": "0.85.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-185.apk",
-  "taille": 13072263,
-  "sha256": "4ca6c0ea866b2aa7fcf0165e3e81a17b2475aa07675a19c01d40369f8cb86ece",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nLe matin, je peux te dire quand ton café est servi, et tu me réponds d'un geste.\nUn papier reçu sur WhatsApp se range dans le Coffre-fort : Partager, puis Tandem.\n❤️"
+  "versionCode": 186,
+  "versionName": "0.86.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-186.apk",
+  "taille": 13079675,
+  "sha256": "7f727c20edeef410d0e1e1c8a576ff102bf52c54831ab745037ec602506a3372",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nDans « Nous deux », le soir, un mot peut maintenant attendre le lendemain matin dans une enveloppe.\nLe café du matin peut être servi jusqu'à 14 h, pour les grasses matinées.\n❤️"
 }
