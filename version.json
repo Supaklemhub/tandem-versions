@@ -1,8 +1,8 @@
 {
-  "versionCode": 187,
-  "versionName": "0.87.0",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-187.apk",
-  "taille": 13096523,
-  "sha256": "ef10dcb9dbf2050ac704575ff0ae229d3207a6584f3ebae947f0a313861bbdef",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nUn rendez-vous peut maintenant être pour plusieurs personnes à la fois, ou pour « Tous ensemble ».\n❤️"
+  "versionCode": 188,
+  "versionName": "0.87.1",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-188.apk",
+  "taille": 13098667,
+  "sha256": "f8ad25735cdbc742595a97d5d073ba88008767c08532bdb6bccb618e7500dfeb",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand la journée est libre, le petit mot d'Aujourd'hui sonne plus juste, et il pense aux traitements qui restent à cocher.\nLe bouton micro est maintenant à droite, à côté d'« Ajouter » : il ne cache plus le texte.\nUn rendez-vous peut être pour plusieurs personnes à la fois, ou pour « Tous ensemble ».\n❤️"
 }
