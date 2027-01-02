@@ -1,8 +1,8 @@
 {
-  "versionCode": 190,
-  "versionName": "0.88.1",
-  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-190.apk",
-  "taille": 13104603,
-  "sha256": "4a1409d2372bd87350f53c86e3106fa5fb8e9ed7e2ba9cf3244f61b6138873c3",
-  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nPour le matin et le soir aussi, tu peux ajouter « Autre chose » avec tes mots, pour Ylan et dans ton espace à toi.\n❤️"
+  "versionCode": 191,
+  "versionName": "0.89.0",
+  "apk": "https://raw.githubusercontent.com/Supaklemhub/tandem-versions/main/tandem-191.apk",
+  "taille": 13109547,
+  "sha256": "aad223817425f4757c37930d4634a118910b663e336809de95e61c920b579179",
+  "nouveautes": "Mon amour, j'ai fait des modifications sur notre application :\nQuand une tâche n'est pas finie, le lendemain Tandem propose ce qu'il reste, sans ce qui est déjà fait.\nOn choisit qui continue, ou « C'est bon comme ça ».\n❤️"
 }
